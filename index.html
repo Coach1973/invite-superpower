@@ -511,6 +511,39 @@ footer a{color:#FFC23D}
   .js mark.sweep{background-size:100% 100%}
   .hero{height:auto}.hero .stage{position:relative;height:auto;min-height:calc(100vh - var(--top))}
 }
+
+/* 2026-11-22 改版：圖文並茂 */
+.need .nimg{margin:-28px -28px 18px;aspect-ratio:3/2;overflow:hidden;background:var(--sand)}
+.need .nimg img{width:100%;height:100%;object-fit:cover}
+.tbl tbody th .ticon{width:72px;height:72px;border-radius:16px;object-fit:cover;margin-bottom:8px;display:block;box-shadow:0 6px 14px -8px rgba(178,92,30,.5)}
+.tbl tbody th span{display:block}
+.fig.duo{position:relative;margin:26px 0 0}
+.fig.duo img{aspect-ratio:3/2}
+.fig.duo .lt,.fig.duo .rt{position:absolute;bottom:14px;max-width:44%;padding:10px 16px;border-radius:14px;font:700 21px/1.5 var(--body);color:#fff;box-shadow:0 8px 18px -8px rgba(0,0,0,.45)}
+.fig.duo .lt{left:14px;background:rgba(232,85,63,.94)}
+.fig.duo .rt{right:14px;background:rgba(46,139,87,.94)}
+@media (max-width:760px){.fig.duo .lt,.fig.duo .rt{position:static;max-width:none;border-radius:0;display:block}}
+.obj{grid-template-columns:110px 340px 1fr}
+.obj .opic{margin:26px 0 26px 26px;align-self:start;overflow:hidden;border-radius:18px;box-shadow:0 10px 24px -14px rgba(178,92,30,.6)}
+.obj .opic img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+@media (max-width:1000px){.obj{grid-template-columns:110px 1fr}.obj .opic{grid-column:2;grid-row:1;margin:20px 20px 0 20px}.obj .body{grid-column:1/-1}.obj .num{grid-row:1}}
+@media (max-width:760px){.obj{grid-template-columns:1fr}.obj .opic,.obj .body,.obj .num{grid-column:auto;grid-row:auto}.obj .opic{margin:18px 18px 0}}
+.must{display:inline-block;vertical-align:middle;margin-left:10px;padding:4px 16px;border-radius:999px;background:var(--coral);color:#fff;font:700 20px/1.5 var(--body)}
+.must-card{border:3px solid var(--coral);position:relative;padding-top:48px}
+.must-card .stamp{position:absolute;right:20px;top:-18px;background:var(--coral);color:#fff;font:700 21px/1 var(--body);padding:10px 20px;border-radius:999px;transform:rotate(-2deg)}
+b.key{color:var(--coral)}
+
+.edm2{display:grid;grid-template-columns:.56fr 1fr;gap:30px;align-items:start;margin-top:30px}
+.edm2 figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:16px}
+.edm2 figure img{width:100%;height:auto;border-radius:14px;display:block}
+.edm2 figcaption{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-top:14px;font-size:20px}
+.edm2 figcaption b{font-size:24px}
+.edm2 figcaption span{color:var(--sub);flex:1 1 140px}
+.e-r{display:grid;gap:26px}
+.share-copy h3{font:700 26px/1.4 var(--body);margin:0 0 10px}
+.sbtns{display:flex;flex-wrap:wrap;gap:12px}
+.cta.line{background:#06C755;border-color:#06C755;color:#fff}
+@media (max-width:860px){.edm2{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -565,18 +598,6 @@ footer a{color:#FFC23D}
   </div>
 </section>
 
-<!-- STATEMENT -->
-<section class="statement band" id="intro" data-nav="導言">
-  <div class="wrap">
-    <p class="kicker">商業計劃書暨互動式教材與簡報系統規劃報告</p>
-    <h2 class="title rise">全方位人才邀約心法商業計劃書暨互動式教材與簡報系統規劃報告</h2>
-    <div class="cols">
-      <p>在現代高度競爭的商業環境中，不論是初創企業、專業服務事務所，或是尋求規模化成長的中小型企業，普遍面臨的共同瓶頸並非缺乏專業技術，而是<mark class="sweep">「無法穩定開拓優質人脈與客戶來源」</mark>。傳統的業務開發模式高度依賴高昂的廣告投放或硬性推銷，這不僅造成獲客成本劇增，更常引發潛在客戶的強烈心理防禦。</p>
-      <p>本報告以資深商務教練在大台南區商業人脈實戰工作坊中的講課精華為核心，全景式解構<mark class="sweep">「將邀約轉化為超能力」</mark>的底層心理學邏輯與言語話術。報告透過原汁原味的逐字對話還原、反直覺商業思維剖析、八大常見抗拒點的降維打擊手冊，並串聯「來賓問卷心理學」與「四十八小時黃金電話回訪標準作業程序」，建構一套兼具實戰落地性與複製能力的商業賦能系統。此外，本報告將該心法進一步轉化為完整的主題簡報腳本以及沉浸式線上互動網頁之工程架構規格，為後續導入數位化培訓與自動化行銷系統提供權威藍圖。</p>
-    </div>
-  </div>
-</section>
-
 <!-- CH1 -->
 <section class="sec" id="ch1" data-nav="商業綱要">
   <div class="wrap">
@@ -593,31 +614,29 @@ footer a{color:#FFC23D}
     </div>
 
     <div class="needs">
-      <article class="need card"><div class="n">1</div><h4>源源不絕的客戶來源</h4><p>顧客永遠不會購買他所不知道的商品或服務。任何企業缺乏曝光與知名度，即便擁有頂級工藝或服務，亦難逃市場淘汰的命運。</p></article>
-      <article class="need card"><div class="n">2</div><h4>具備協作能力的關鍵人才</h4><p>單打獨鬥的產能存在物理上限。企業若無法組建團隊並吸引專業人才協作，創業者終將被日常瑣事淹沒，無法實現事業的規模化升級。</p></article>
-      <article class="need card"><div class="n">3</div><h4>賞識並挹注資源的伯樂與貴人</h4><p>事業擴張往往需要天使投資人或具備深厚人脈資本的商業前輩提攜。如同資深修車技師在身心俱疲之際，因過往極致的專業與誠信，獲得老客戶主動出資、尋覓廠房以促成新事業創立，這種伯樂關係唯有在長期互信的優質商業環境中方能孕育。</p></article>
+      <article class="need card"><figure class="nimg"><img data-slot="IMG-016" src="images/need-1.webp" width="600" height="600" alt="一條金色小路上排隊走向溫暖小店的客人" loading="lazy"></figure><div class="n">1</div><h4>源源不絕的客戶來源</h4><p>顧客永遠不會購買他所不知道的商品或服務。任何企業缺乏曝光與知名度，即便擁有頂級工藝或服務，亦難逃市場淘汰的命運。</p></article>
+      <article class="need card"><figure class="nimg"><img data-slot="IMG-017" src="images/need-2.webp" width="600" height="600" alt="三位不同專業的夥伴把拼圖拼在一起" loading="lazy"></figure><div class="n">2</div><h4>具備協作能力的關鍵人才</h4><p>單打獨鬥的產能存在物理上限。企業若無法組建團隊並吸引專業人才協作，創業者終將被日常瑣事淹沒，無法實現事業的規模化升級。</p></article>
+      <article class="need card"><figure class="nimg"><img data-slot="IMG-018" src="images/need-3.webp" width="600" height="600" alt="資深前輩把金色燈籠與小樹苗交給年輕創業者" loading="lazy"></figure><div class="n">3</div><h4>賞識並挹注資源的伯樂與貴人</h4><p>事業擴張往往需要天使投資人或具備深厚人脈資本的商業前輩提攜。如同資深修車技師在身心俱疲之際，因過往極致的專業與誠信，獲得老客戶主動出資、尋覓廠房以促成新事業創立，這種伯樂關係唯有在長期互信的優質商業環境中方能孕育。</p></article>
     </div>
 
     <p>下表系統性對比了創業三大剛需的本質內涵、缺乏時面臨的營運危機，以及透過體系化商務平台所能獲致的突破解方：</p>
     <table class="tbl">
       <thead><tr><th>創業核心剛需</th><th>本質內涵與市場定律</th><th>缺乏此要素時的營運瓶頸</th><th>體系化商業平台的突破路徑</th></tr></thead>
       <tbody>
-        <tr><th>客戶來源 (Customers)</th><td data-label="本質內涵與市場定律">顧客絕不購買未知的產品；營收規模直接取決於有效觸角。</td><td data-label="缺乏此要素時的營運瓶頸">被動等待過路客或熟客枯竭，獲客成本隨廣告紅利遞減而暴增。</td><td data-label="體系化商業平台的突破路徑" class="good">透過各產業商務戰友的精準轉介，建立持續穩健的高信任度案源。</td></tr>
-        <tr><th>專業人才 (Talents)</th><td data-label="本質內涵與市場定律">單打獨鬥的產能受限於時間精力；規模化依賴團隊分工。</td><td data-label="缺乏此要素時的營運瓶頸">業務規模卡在產能天花板，創業者淪為全天無休的高級工匠。</td><td data-label="體系化商業平台的突破路徑" class="good">在嚴謹的商務協作網絡中篩選並吸引合夥夥伴，建構跨界服務矩陣。</td></tr>
-        <tr><th>商業伯樂 (Mentors &amp; Angels)</th><td data-label="本質內涵與市場定律">事業飛躍需要資金注資、戰略視野與高階人脈背書。</td><td data-label="缺乏此要素時的營運瓶頸">缺乏足夠槓桿資本與指導者，遭遇景氣震盪時抗風險能力薄弱。</td><td data-label="體系化商業平台的突破路徑" class="good">藉由長期面對面展現誠信專業，吸引天使投資人主動挹注資金與通路。</td></tr>
+        <tr><th><img class="ticon" src="images/need-1.webp" width="96" height="96" alt="" loading="lazy"><span>客戶來源 (Customers)</span></th><td data-label="本質內涵與市場定律">顧客絕不購買未知的產品；營收規模直接取決於有效觸角。</td><td data-label="缺乏此要素時的營運瓶頸">被動等待過路客或熟客枯竭，獲客成本隨廣告紅利遞減而暴增。</td><td data-label="體系化商業平台的突破路徑" class="good">透過各產業商務戰友的精準轉介，建立持續穩健的高信任度案源。</td></tr>
+        <tr><th><img class="ticon" src="images/need-2.webp" width="96" height="96" alt="" loading="lazy"><span>專業人才 (Talents)</span></th><td data-label="本質內涵與市場定律">單打獨鬥的產能受限於時間精力；規模化依賴團隊分工。</td><td data-label="缺乏此要素時的營運瓶頸">業務規模卡在產能天花板，創業者淪為全天無休的高級工匠。</td><td data-label="體系化商業平台的突破路徑" class="good">在嚴謹的商務協作網絡中篩選並吸引合夥夥伴，建構跨界服務矩陣。</td></tr>
+        <tr><th><img class="ticon" src="images/need-3.webp" width="96" height="96" alt="" loading="lazy"><span>商業伯樂 (Mentors &amp; Angels)</span></th><td data-label="本質內涵與市場定律">事業飛躍需要資金注資、戰略視野與高階人脈背書。</td><td data-label="缺乏此要素時的營運瓶頸">缺乏足夠槓桿資本與指導者，遭遇景氣震盪時抗風險能力薄弱。</td><td data-label="體系化商業平台的突破路徑" class="good">藉由長期面對面展現誠信專業，吸引天使投資人主動挹注資金與通路。</td></tr>
       </tbody>
     </table>
 
-    <div class="split rev" style="margin-top:90px">
-      <div>
-        <h3 class="rise">1.2 獲客雙軌對比：廣告資本消耗 vs. 開口邀約超能力</h3>
-        <p>企業建立客戶與人脈連結的途徑主要分為兩大路徑：</p>
-        <div class="tracks">
-          <div class="track ad card"><h4>資本密集型廣告推廣</h4><p>透過社群廣告、實體看板、廣播電視或印刷傳單進行廣播式曝光。其優點在於不會直接遭遇潛在客戶的當面回絕，但缺點是資金消耗極大且轉換率無法掌握。</p></div>
-          <div class="track talk card"><h4>零資本開口邀約</h4><p>創業者憑藉自身的商業認知與話術能力主動開口。這項能力的優點是零財務門檻、隨處可用，且一旦鍛鍊成熟，創業者被置於任何陌生市場皆能迅速生根發芽，建立龐大的人脈與商機網絡；然而，其代價便是必須直面人性中對「被拒絕」的原始恐懼。</p></div>
-        </div>
+    <div style="margin-top:90px">
+      <h3 class="rise">1.2 獲客雙軌對比：廣告資本消耗 vs. 開口邀約超能力</h3>
+      <p>企業建立客戶與人脈連結的途徑主要分為兩大路徑。左邊是花錢的看板，右邊是走到哪說到哪的口碑：</p>
+      <figure class="fig w duo"><img data-slot="IMG-003" src="images/img-003.webp?v=2" width="1000" height="667" alt="左半邊：路邊的T型看板燒著金幣，只有開在這條路上的車看得到；右半邊：兩個人面對面愉快交談，口碑沿著小路傳到咖啡館、辦公室和村落"><span class="lt">只有開在這條路上的車才看得到，還要一直燒錢</span><span class="rt">不花錢，走到哪裡就能說到哪裡</span></figure>
+      <div class="tracks">
+        <div class="track ad card"><h4>資本密集型廣告推廣（左）</h4><p>透過社群廣告、實體看板、廣播電視或印刷傳單進行廣播式曝光。其優點在於不會直接遭遇潛在客戶的當面回絕，但缺點是資金消耗極大且轉換率無法掌握。</p></div>
+        <div class="track talk card"><h4>零資本開口邀約（右）</h4><p>創業者憑藉自身的商業認知與話術能力主動開口。這項能力的優點是零財務門檻、隨處可用，且一旦鍛鍊成熟，創業者被置於任何陌生市場皆能迅速生根發芽，建立龐大的人脈與商機網絡；然而，其代價便是必須直面人性中對「被拒絕」的原始恐懼。</p></div>
       </div>
-      <figure class="fig"><img data-slot="IMG-003" src="images/img-003.webp" width="1000" height="750" alt="左邊是燒錢的廣告看板與飛走的金幣，右邊是兩個人面對面愉快交談"></figure>
     </div>
   </div>
 </section>
@@ -756,42 +775,42 @@ footer a{color:#FFC23D}
       <label class="switch"><input type="checkbox" id="practiceSw"> 練習模式：先遮住話術，自己想一遍</label>
     </div>
     <div class="objs" id="objs">
-      <article class="obj card"><div class="num">1</div><div class="body">
+      <article class="obj card"><div class="num">1</div><figure class="opic"><img data-slot="IMG-019" src="images/ex-1.webp" width="600" height="450" alt="天剛亮的高爾夫球場，商務人士揮出第一桿，遠方客戶等著握手" loading="lazy"></figure><div class="body">
         <h3>「聽說你們有 KPI / 業績壓力 / 一定要拉人」</h3>
         <div class="rows"><div><b>表面藉口下的心理本質</b>恐懼被機構考核拘束，害怕承擔無謂的業務指標</div><div><b>反直覺破解核心邏輯</b>反詰溯源，以合約事實粉碎傳言；以高爾夫代價論重新定義自我要求；點明無罰則但「失去信任是最大懲罰」</div></div>
         <div class="script"><b class="lbl">講者標準降維打擊話術</b><div class="veil"><button type="button">揭曉話術</button></div><div class="txt">「你在哪裡聽說有 KPI 的？我在商會十二年，翻遍所有官方手冊從沒見過 KPI 三個字！如果你重要客戶約你清晨四點半打高爾夫談合約，你去不去？去了叫付出代價，不去只是放棄客戶。我們都是老闆，沒人管得了老闆，這裡沒有任何罰則，但不守信用、放鴿子，失去幾十位老闆的信任就是最大的懲罰！」</div></div>
       </div></article>
-      <article class="obj card"><div class="num">2</div><div class="body">
+      <article class="obj card"><div class="num">2</div><figure class="opic"><img data-slot="IMG-020" src="images/ex-2.webp" width="600" height="450" alt="一個人手握各色社團旗幟，面前一座金橋通向熱鬧的商業市集" loading="lazy"></figure><div class="body">
         <h3>「我已經參加很多社團了（扶輪/獅子等）」</h3>
         <div class="rows"><div><b>表面藉口下的心理本質</b>自詡社交人脈豐沛，試圖以此證明自己無需新平台</div><div><b>反直覺破解核心邏輯</b>逆向高度肯定其人脈資本，直擊「社團只能公益付出無法談商業變現」的痛點，定位平台為「人脈轉化變現出口」</div></div>
         <div class="script"><b class="lbl">講者標準降維打擊話術</b><div class="veil"><button type="button">揭曉話術</button></div><div class="txt">「太棒了！越是參加很多社團的人，在商務平台效果越好！因為你在傳統社團只能談公益、做奉獻，一旦推銷業務就會招人厭煩。而商務平台是專門談生意的地方，創辦人更鼓勵大家賺到錢後去參加兩到三個社團做公益。唯有透過這個平台，你才能把你過去在社團所有的巨大付出，徹底整合成可落地的商業營收！」</div></div>
       </div></article>
-      <article class="obj card"><div class="num">3</div><div class="body">
+      <article class="obj card"><div class="num">3</div><figure class="opic"><img data-slot="IMG-021" src="images/ex-3.webp" width="600" height="450" alt="忙碌的師傅手忙腳亂，天上降下一封發光的金色邀請函" loading="lazy"></figure><div class="body">
         <h3>「我很忙、沒時間開會」</h3>
         <div class="rows"><div><b>表面藉口下的心理本質</b>誤以為自身產能飽和，或將時間耗費於低價值瑣事</div><div><b>反直覺破解核心邏輯</b>重新定義忙碌本質；運用 80/20 法則診斷產能瓶頸；以超級大客戶即時邀約作對比試探</div></div>
         <div class="script"><b class="lbl">講者標準降維打擊話術</b><div class="veil"><button type="button">揭曉話術</button></div><div class="txt">「你很忙太棒了！忙代表有生意、有工做，那一定有人給你案子，那個人叫客戶。但我想請教，你每天忙得不可開交，是在服務那 80% 的零碎客戶賺 20% 的辛苦錢，還是服務 20% 的關鍵客戶賺 80% 的大錢？如果今天鴻海董座或大企業總裁要約你見面合作，你挪不挪得出時間？我現在要帶你認識的就是這種層級的夥伴！」</div></div>
       </div></article>
-      <article class="obj card"><div class="num">4</div><div class="body">
+      <article class="obj card"><div class="num">4</div><figure class="opic"><img data-slot="IMG-022" src="images/ex-4.webp" width="600" height="450" alt="放大鏡檢視打叉的金字塔圖，旁邊是老闆們圍坐的圓桌" loading="lazy"></figure><div class="body">
         <h3>「你們這是不是傳直銷 / 老鼠會？」</h3>
         <div class="rows"><div><b>表面藉口下的心理本質</b>對主動開口者的刻板定型防禦，曾遭受惡意推銷之歷史創傷</div><div><b>反直覺破解核心邏輯</b>嚴格比對傳直銷三要素（抽人頭佣金、賣特定產品、走上下線階層），證明一項不符；以本業銷售作類比反詰</div></div>
         <div class="script"><b class="lbl">講者標準降維打擊話術</b><div class="veil"><button type="button">揭曉話術</button></div><div class="txt">「我完全理解你的顧慮。但傳直銷必須具備三個特徵：第一，找人進來有推薦獎金或分紅，我們介紹人零佣金；第二，進來必須銷售該公司的特定產品，而我們全都在賣自己的本業與品牌；第三，有上下線階層。請問你去找買車客戶，別人說你拉人買車是老鼠會，你接受嗎？我們是在組建各行業的菁英智囊團，絕非傳銷。」</div></div>
       </div></article>
-      <article class="obj card"><div class="num">5</div><div class="body">
+      <article class="obj card"><div class="num">5</div><figure class="opic"><img data-slot="IMG-023" src="images/ex-5.webp" width="600" height="450" alt="晨曦中的屋頂，幾位老闆圍著咖啡桌討論，月亮漸漸淡去" loading="lazy"></figure><div class="body">
         <h3>「太早了，我起不來 / 我都熬夜」</h3>
         <div class="rows"><div><b>表面藉口下的心理本質</b>生理作息惰性，缺乏早起所能換取價值的具體想像</div><div><b>反直覺破解核心邏輯</b>揭示清晨時段是頂級企業主無干擾交流之黃金窗口；展示全勤背後蘊含的高度商業自律</div></div>
         <div class="script"><b class="lbl">講者標準降維打擊話術</b><div class="veil"><button type="button">揭曉話術</button></div><div class="txt">「你晚上熬夜做設計，早上爬不起來，我完全懂。但你仔細想想，白天大家都要趕工、跑工地、應付客戶電話，什麼時候幾十位身價不菲的老闆能關掉手機、心無旁騖地坐下來只研究怎麼幫你介紹生意？只有清晨！當全城都還在熟睡，我們已經把一週最重要的商業引薦完成，這叫無可取代的高效降維打擊。」</div></div>
       </div></article>
-      <article class="obj card"><div class="num">6</div><div class="body">
+      <article class="obj card"><div class="num">6</div><figure class="opic"><img data-slot="IMG-024" src="images/ex-6.webp" width="600" height="450" alt="一枚金幣種成結滿金果的小樹，老闆們開心採收" loading="lazy"></figure><div class="body">
         <h3>「太貴了，年費手頭緊 / 沒錢」</h3>
         <div class="rows"><div><b>表面藉口下的心理本質</b>財務安全感匱乏，對投資回報率（ROI）存疑</div><div><b>反直覺破解核心邏輯</b>若真實赤貧則婉拒以保團隊健康；若為推託則以長期老闆群聚的商業邏輯進行理性檢驗</div></div>
         <div class="script"><b class="lbl">講者標準降維打擊話術</b><div class="veil"><button type="button">揭曉話術</button></div><div class="txt">「如果四萬塊對你當前的營運真的會造成沉重負擔，那坦白說你現在確實不適合加入，因為過度急迫想回本會破壞互信。但如果這只是一筆正常的事業投資，你想想看，現場幾十位各行各業精明的老闆，每年續約、每週早起，難道大家腦袋都有問題？是因為在裡面賺到的營業額遠遠超越這筆費用，大家才會堅定留下來。」</div></div>
       </div></article>
-      <article class="obj card"><div class="num">7</div><div class="body">
+      <article class="obj card"><div class="num">7</div><figure class="opic"><img data-slot="IMG-025" src="images/ex-7.webp" width="600" height="450" alt="機場窗邊的旅人，遠方會議桌上同事舉手代他發言，虛線相連" loading="lazy"></figure><div class="body">
         <h3>「我常出差，無法保證每週出席」</h3>
         <div class="rows"><div><b>表面藉口下的心理本質</b>恐懼不可抗力事件導致違規受罰，完美主義作祟</div><div><b>反直覺破解核心邏輯</b>運用 168 小時機率論破除意外宿命論；詳解代理人制度之商業備援機制</div></div>
         <div class="script"><b class="lbl">講者標準降維打擊話術</b><div class="veil"><button type="button">揭曉話術</button></div><div class="txt">「一個禮拜有一百六十八個小時，爆胎生病不可能每次都剛好挑在開會那兩小時，半年三次豁免就是為了應對意外。至於排定好的商務出差，商會設計了極度完善的『代理人機制』，由你的同事或受託夥伴代表出席為你發言，你的事業宣傳不中斷，更展現了你企業制度化的備援實力。」</div></div>
       </div></article>
-      <article class="obj card"><div class="num">8</div><div class="body">
+      <article class="obj card"><div class="num">8</div><figure class="opic"><img data-slot="IMG-026" src="images/ex-8.webp" width="600" height="450" alt="左邊一百人的灰色人海，右邊二十人的小圈圈中一人被聚光燈照亮" loading="lazy"></figure><div class="body">
         <h3>「別的分會人比較多，我想選大分會」</h3>
         <div class="rows"><div><b>表面藉口下的心理本質</b>盲目追求人潮規模，忽略自身在群體中的辨識度與資源分配</div><div><b>反直覺破解核心邏輯</b>剖析大分會資源稀釋 vs. 中小規模分會核心地位；強調從 1/100 雜音到 1/20 標竿的先發優勢</div></div>
         <div class="script"><b class="lbl">講者標準降維打擊話術</b><div class="veil"><button type="button">揭曉話術</button></div><div class="txt">「去到一百人的分會，你只是百分之一，可能加入半年大家連你的名字都記不全；但在二十幾人的精英分會，你是二十分之一的核心元老。未來看著分會成長到五十人、八十人，後面進來的每位老闆都視你為前輩導師。你希望在浩瀚人海中被稀釋淹沒，還是在精緻團隊中被深度看見？」</div></div>
@@ -822,12 +841,12 @@ footer a{color:#FFC23D}
       <div class="insight" id="insight" aria-live="polite">當來賓第七題勾選肯定、第八題卻勾選否定或考慮時，便留下了一個絕佳的邏輯切入點。<br><b>試試看：</b>替來賓勾選上面兩題，看看會出現什麼訊號。</div>
     </div>
 
-    <h3 class="rise" style="margin-top:80px">5.2 現場預約承諾：化突襲為契約服務</h3>
+    <h3 class="rise" style="margin-top:80px">5.2 現場預約承諾：化突襲為契約服務 <span class="must">非常重要：心理契約</span></h3>
     <p>在來賓填寫問卷即將離席之際，接待幹部必須落實一段標準對話，徹底消除日後通話的「干擾」屬性：</p>
-    <div class="receipt card">
+    <div class="receipt card must-card"><div class="stamp">現場一定要做，不能省</div>
       <blockquote>「張總，非常感謝您今天早起蒞臨。我們非常重視每一位商務貴賓的體驗。依照團隊標準流程，在會議結束後四十八小時之內，我會為您進行一通大約三分鐘的簡短電話回訪，向您請教對今日流程的寶貴建議。請問今天下午四點，或是明天上午十點，哪一個時段您接聽電話比較方便？」</blockquote>
     </div>
-    <p style="margin-top:22px">此一動作在心理學上確立了<mark class="sweep">「心理契約」</mark>。當約定時間撥通電話時，該行為即從「陌生推銷干擾」轉變為「信守承諾的專業服務」。</p>
+    <p style="margin-top:22px"><b class="key">這一步最重要：</b>此一動作在心理學上確立了<mark class="sweep">「心理契約」</mark>。當約定時間撥通電話時，該行為即從「陌生推銷干擾」轉變為「信守承諾的專業服務」。</p>
 
     <div class="split rev" style="margin-top:80px;align-items:end">
       <div>
@@ -846,7 +865,7 @@ footer a{color:#FFC23D}
         <div class="ticks"><span>0 秒</span><span>10 秒</span><span>90 秒</span><span>180 秒</span></div>
       </div>
       <div class="phase-grid" style="margin-top:24px">
-        <article class="phase card" data-ph="0"><div class="when">前 10 秒</div><h4>第一階段：心理定錨與破冰</h4><dl><dt>目標</dt><dd>粉碎來電猜疑，確立對話時限。</dd><dt>核心動作</dt><dd>標明身分、提及昨日時間承諾、鎖定三分鐘時長。</dd><dt>標準範例</dt><dd>「張總您好，我是昨天在貴田飯店晨會為您服務的接待幹部陳建銘。依照昨天我們約定好的時間，在上午十點致電給您，耽誤您三分鐘時間做個回饋確認，目前方便通話嗎？」</dd></dl></article>
+        <article class="phase card" data-ph="0"><div class="when">前 10 秒</div><h4>第一階段：心理定錨與破冰</h4><dl><dt>目標</dt><dd>粉碎來電猜疑，確立對話時限。</dd><dt>核心動作</dt><dd>標明身分、提及昨日時間承諾、鎖定三分鐘時長。</dd><dt>標準範例</dt><dd>「張總您好，我是昨天在桂田飯店晨會為您服務的接待幹部陳建銘。依照昨天我們約定好的時間，在上午十點致電給您，耽誤您三分鐘時間做個回饋確認，目前方便通話嗎？」</dd></dl></article>
         <article class="phase card" data-ph="1"><div class="when">第 10 秒至第 90 秒</div><h4>第二階段：事實佐證與靈魂提問</h4><dl><dt>目標</dt><dd>基於事實建立不可反駁的邏輯閉環。</dd><dt>核心動作</dt><dd>引述問卷具體內容、確認事業獲客剛需、拋出靈魂提問。</dd><dt>標準範例</dt><dd>「張總，拜讀了您昨天在問卷上的寶貴回饋，您提到您的本業是商業室內裝修，且您非常認同分會的引薦機制能實質帶來生意。既然您的事業需要更多優質客源，而我們分會過去一年正好有大量店面拓展的商業需求，那我感到非常好奇：究竟是什麼關鍵原因，讓您昨天沒有選擇提交申請呢？」</dd></dl></article>
         <article class="phase card" data-ph="2"><div class="when">第 90 秒至 180 秒</div><h4>第三階段：精準解惑與明確決策</h4><dl><dt>目標</dt><dd>探尋真實阻礙，追求明確拒絕或推動二次參訪。</dd><dt>核心動作</dt><dd>拆解真實疑慮、破除誤解、鎖定下一步行動。</dd><dt>標準範例</dt><dd>若發現其為時間誤解則當場釐清；若為家庭疑慮則建議邀請另一半同訪；若確不合適則誠懇祝福，維持頂級團隊風範。</dd></dl></article>
       </div>
@@ -1163,20 +1182,45 @@ footer a{color:#FFC23D}
   </div>
 </section>
 
-<!-- EDM -->
+<!-- EDM（2026-11-22 重做：水彩新圖＋大預覽＋一鍵下載／分享） -->
 <section class="sec tight" id="edm" data-nav="EDM">
   <div class="wrap">
     <div class="chap"><span class="tag">EDM 下載・一鍵分享</span></div>
     <h2 class="rise">分享給正在害怕開口的夥伴</h2>
-    <div class="edm">
-      <figure class="card"><img src="edm/edm-vertical.webp" width="1080" height="1920" alt="直式 EDM：邀約超能力，將推銷轉化為連結"><div class="dl"><a class="cta" href="edm/edm-vertical.webp" download="邀約超能力-直式EDM.jpg">下載直式（LINE、限動）</a></div></figure>
-      <div>
-        <figure class="card"><img src="edm/edm-horizontal.webp" width="1920" height="1080" alt="橫式 EDM：邀約超能力，將推銷轉化為連結"><div class="dl"><a class="cta" href="edm/edm-horizontal.webp" download="邀約超能力-橫式EDM.jpg">下載橫式（FB、簡報）</a></div></figure>
+    <p class="lead">兩種尺寸都附上 QR Code，掃了就能直接進到這一頁。</p>
+    <div class="edm2">
+      <figure class="e-v">
+        <a href="edm/edm-vertical.jpg" target="_blank" rel="noopener"><img src="edm/edm-vertical.jpg" width="1080" height="1920" alt="直式 EDM：邀約超能力，將推銷轉化為連結，附 QR Code" loading="lazy"></a>
+        <figcaption><b>直式</b><span>LINE、限時動態</span><a class="cta" href="edm/edm-vertical.jpg" download="邀約超能力-直式EDM.jpg">下載直式</a></figcaption>
+      </figure>
+      <div class="e-r">
+        <figure class="e-h">
+          <a href="edm/edm-horizontal.jpg" target="_blank" rel="noopener"><img src="edm/edm-horizontal.jpg" width="1920" height="1080" alt="橫式 EDM：邀約超能力，將推銷轉化為連結，附 QR Code" loading="lazy"></a>
+          <figcaption><b>橫式</b><span>FB、簡報、Email</span><a class="cta" href="edm/edm-horizontal.jpg" download="邀約超能力-橫式EDM.jpg">下載橫式</a></figcaption>
+        </figure>
         <div class="share-copy card">
-          <p id="shareText" style="margin:0 0 14px">你害怕的不是開口，而是藏在基因裡的「被拒絕恐懼症」。這份《邀約超能力》互動教材，把八大抗拒點拆招、48 小時黃金回訪都做成可以玩的演練，推薦給你！</p>
-          <button class="cta leaf" type="button" id="shareBtn">分享這一頁</button> <span id="shareMsg" aria-live="polite"></span>
+          <h3>一鍵轉給朋友</h3>
+          <p id="shareText" style="margin:0 0 16px">你害怕的不是開口，而是藏在基因裡的「被拒絕恐懼症」。這份《邀約超能力》互動教材，把八大抗拒點拆招、48 小時黃金回訪都做成可以玩的演練，推薦給你！</p>
+          <div class="sbtns">
+            <button class="cta leaf" type="button" id="shareBtn">分享這一頁</button>
+            <a class="cta line" id="lineBtn" href="#" target="_blank" rel="noopener">傳到 LINE</a>
+            <button class="cta ghost" type="button" id="copyBtn">複製文字＋網址</button>
+          </div>
+          <span id="shareMsg" aria-live="polite"></span>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- APPENDIX：規劃報告導言（原在封面後，教練 11/22 要求移到最後） -->
+<section class="statement band" id="appendix" data-nav="附錄">
+  <div class="wrap">
+    <p class="kicker">附錄・完整規劃報告導言</p>
+    <h2 class="title rise">全方位人才邀約心法商業計劃書暨互動式教材與簡報系統規劃報告</h2>
+    <div class="cols">
+      <p>在現代高度競爭的商業環境中，不論是初創企業、專業服務事務所，或是尋求規模化成長的中小型企業，普遍面臨的共同瓶頸並非缺乏專業技術，而是<mark class="sweep">「無法穩定開拓優質人脈與客戶來源」</mark>。傳統的業務開發模式高度依賴高昂的廣告投放或硬性推銷，這不僅造成獲客成本劇增，更常引發潛在客戶的強烈心理防禦。</p>
+      <p>本報告以資深商務教練在大台南區商業人脈實戰工作坊中的講課精華為核心，全景式解構<mark class="sweep">「將邀約轉化為超能力」</mark>的底層心理學邏輯與言語話術。報告透過原汁原味的逐字對話還原、反直覺商業思維剖析、八大常見抗拒點的降維打擊手冊，並串聯「來賓問卷心理學」與「四十八小時黃金電話回訪標準作業程序」，建構一套兼具實戰落地性與複製能力的商業賦能系統。此外，本報告將該心法進一步轉化為完整的主題簡報腳本以及沉浸式線上互動網頁之工程架構規格，為後續導入數位化培訓與自動化行銷系統提供權威藍圖。</p>
     </div>
   </div>
 </section>
@@ -1407,11 +1451,11 @@ function sim(){ chat.innerHTML=''; $('#lvl').textContent='第一關';
   say('sys','約定時間：上午十點。電話接通……').then(function(){ return say('him','喂？',500) }).then(function(){
   choose([
     {t:'「張總您好，我們分會這個月有入會優惠，您考慮得怎麼樣了？」',go:function(){ say('me','張總您好，我們分會這個月有入會優惠，您考慮得怎麼樣了？').then(function(){ hang('（又是推銷……）我在忙，再說吧。') }) }},
-    {t:'「張總您好，我是昨天在貴田飯店晨會為您服務的接待幹部陳建銘。依照昨天我們約定好的時間，在上午十點致電給您，耽誤您三分鐘時間做個回饋確認，目前方便通話嗎？」',go:lv2},
+    {t:'「張總您好，我是昨天在桂田飯店晨會為您服務的接待幹部陳建銘。依照昨天我們約定好的時間，在上午十點致電給您，耽誤您三分鐘時間做個回饋確認，目前方便通話嗎？」',go:lv2},
     {t:'「喂，張總嗎？昨天的會您覺得怎麼樣？有空出來喝個咖啡聊聊嗎？」',go:function(){ say('me','喂，張總嗎？昨天的會您覺得怎麼樣？有空出來喝個咖啡聊聊嗎？').then(function(){ hang('你哪位？我現在沒空。') }) }}
   ]); });
 }
-function lv2(){ sfx.good(); say('me','張總您好，我是昨天在貴田飯店晨會為您服務的接待幹部陳建銘。依照昨天我們約定好的時間，在上午十點致電給您，耽誤您三分鐘時間做個回饋確認，目前方便通話嗎？').then(function(){ return say('him','喔，對，昨天有約。可以，你說。',700) }).then(function(){ $('#lvl').textContent='第二關'; return say('sys','過關！身分確認 ➔ 履行昨日承諾 ➔ 設定時間邊界。',400) }).then(function(){
+function lv2(){ sfx.good(); say('me','張總您好，我是昨天在桂田飯店晨會為您服務的接待幹部陳建銘。依照昨天我們約定好的時間，在上午十點致電給您，耽誤您三分鐘時間做個回饋確認，目前方便通話嗎？').then(function(){ return say('him','喔，對，昨天有約。可以，你說。',700) }).then(function(){ $('#lvl').textContent='第二關'; return say('sys','過關！身分確認 ➔ 履行昨日承諾 ➔ 設定時間邊界。',400) }).then(function(){
   choose([
     {t:'「張總，拜讀了您昨天在問卷上的寶貴回饋，您提到您的本業是商業室內裝修，且您非常認同分會的引薦機制能實質帶來生意。既然您的事業需要更多優質客源，而我們分會過去一年正好有大量店面拓展的商業需求……」',go:lv3},
     {t:'「張總，我們分會真的很棒，很多老闆都賺到錢，您一定要加入！」',go:function(){ say('me','張總，我們分會真的很棒，很多老闆都賺到錢，您一定要加入！').then(function(){ hang('（推銷急迫感爆表）嗯……我再考慮看看。') }) }}
@@ -1464,6 +1508,9 @@ $('#shareBtn').addEventListener('click',function(){ var msg=$('#shareMsg'), data
   if(navigator.share && (!navigator.canShare || navigator.canShare(data))){ navigator.share(data).catch(function(err){ if(err && err.name!=='AbortError') copyText(data.text+' '+data.url,function(){msg.textContent='連結已複製'}) }); }
   else copyText(data.text+' '+data.url,function(){ msg.textContent='連結已複製'; setTimeout(function(){msg.textContent=''},2000) });
 });
+
+$('#lineBtn').href='https://social-plugins.line.me/lineit/share?url='+encodeURIComponent(location.href.split('#')[0]);
+$('#copyBtn').addEventListener('click',function(){ var msg=$('#shareMsg'); copyText($('#shareText').textContent+' '+location.href.split('#')[0],function(){ msg.textContent='已複製，直接貼給朋友'; setTimeout(function(){msg.textContent=''},2500) }); });
 })();
 </script>
 </body>

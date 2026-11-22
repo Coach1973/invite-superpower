@@ -24,11 +24,11 @@
   {
     "id": "IMG-003",
     "file": "images/img-003.webp",
-    "section": "1.2 獲客雙軌對比",
+    "section": "1.2 獲客雙軌對比（11/22 重畫：左看板右口碑）",
     "type": "概念",
-    "ratio": "4:3",
+    "ratio": "3:2",
     "ref": "無",
-    "prompt": "Split composition: on the left a big advertising billboard on a pole with gold coins flying away from it into the wind; on the right two business owners standing face to face, smiling and chatting warmly with speech-bubble-shaped soft clouds above them, on a sunny meadow path. Contrast between costly broadcasting and simple sincere conversation. Aspect ratio 4:3. Style: Warm Japanese-style watercolor and gouache storybook illustration, soft early-morning sunlight, palette of sunflower yellow (#FFC23D), tangerine orange (#FF8A3D), fresh leaf green (#2E8B57) and clear sky blue (#3AA9D6) on warm cream paper (#FFF8EC), gentle paper grain, friendly rounded Taiwanese business people in smart-casual clothes, optimistic, relaxing and encouraging mood, clean uncluttered composition with calm negative space. No text, no letters, no numbers, no labels, no watermark, no logo.",
+    "prompt": "Wide split composition divided by a soft vertical watercolor wash into two equal halves. LEFT HALF: a highway at the roadside with a tall T-shaped (T-bar) advertising billboard standing beside the road; only a few cars driving along that road pass by and can see it, golden coins burning and floating away from the billboard like sparks, empty meadow behind it that nobody on foot sees. RIGHT HALF: two smiling Taiwanese business people chatting face to face, and from them a long winding free path with small soft speech-bubble clouds travelling along it to a cafe, an office, a market street and a village on distant hills, showing word of mouth that costs nothing and goes everywhere they walk. Aspect ratio 16:9. Style: Warm Japanese-style watercolor and gouache storybook illustration, soft early-morning sunlight, palette of sunflower yellow (#FFC23D), tangerine orange (#FF8A3D), fresh leaf green (#2E8B57) and clear sky blue (#3AA9D6) on warm cream paper (#FFF8EC), gentle paper grain, friendly rounded Taiwanese business people in smart-casual clothes, optimistic, relaxing and encouraging mood, clean uncluttered composition with calm negative space. No text, no letters, no numbers, no labels, no watermark, no logo.",
     "caption": "廣告燒錢 vs. 開口交談",
     "alt": "左邊是燒錢的廣告看板與飛走的金幣，右邊是兩個人面對面愉快交談"
   },
@@ -163,5 +163,126 @@
     "prompt": "A group of seven diverse business partners seen from behind walking side by side toward a huge golden sunrise over warm hills, some raising their arms joyfully, long soft shadows behind them. Wide composition with open sky in the upper half for headline space. Aspect ratio 16:9. Style: Warm Japanese-style watercolor and gouache storybook illustration, soft early-morning sunlight, palette of sunflower yellow (#FFC23D), tangerine orange (#FF8A3D), fresh leaf green (#2E8B57) and clear sky blue (#3AA9D6) on warm cream paper (#FFF8EC), gentle paper grain, friendly rounded Taiwanese business people in smart-casual clothes, optimistic, relaxing and encouraging mood, clean uncluttered composition with calm negative space. No text, no letters, no numbers, no labels, no watermark, no logo.",
     "caption": "並肩迎向晨曦",
     "alt": "晨曦中，一群夥伴並肩朝著升起的太陽前進"
+  },
+  {
+    "id": "IMG-016",
+    "file": "images/need-1.webp",
+    "section": "1.1 三大剛需圖示 1",
+    "type": "概念",
+    "ratio": "1:1",
+    "ref": "無",
+    "prompt": "A cheerful steady line of friendly customers walking along a golden path toward a cozy small shop with a wide open door and warm light, tiny sparkles above the shop, centered square icon-like composition on cream paper. Aspect ratio 1:1. Style: Warm Japanese-style watercolor and gouache storybook illustration, soft early-morning sunlight, palette of sunflower yellow (#FFC23D), tangerine orange (#FF8A3D), fresh leaf green (#2E8B57) and clear sky blue (#3AA9D6) on warm cream paper (#FFF8EC), gentle paper grain, friendly rounded Taiwanese business people in smart-casual clothes, optimistic, relaxing and encouraging mood, clean uncluttered composition with calm negative space. No text, no letters, no numbers, no labels, no watermark, no logo.",
+    "caption": "",
+    "alt": ""
+  },
+  {
+    "id": "IMG-017",
+    "file": "images/need-2.webp",
+    "section": "1.1 三大剛需圖示 2",
+    "type": "概念",
+    "ratio": "1:1",
+    "ref": "無",
+    "prompt": "Three colleagues in different work outfits (a mechanic, a designer, an accountant) smiling and fitting together three large colorful jigsaw puzzle pieces into one whole, centered square icon-like composition on cream paper. Aspect ratio 1:1. Style: Warm Japanese-style watercolor and gouache storybook illustration, soft early-morning sunlight, palette of sunflower yellow (#FFC23D), tangerine orange (#FF8A3D), fresh leaf green (#2E8B57) and clear sky blue (#3AA9D6) on warm cream paper (#FFF8EC), gentle paper grain, friendly rounded Taiwanese business people in smart-casual clothes, optimistic, relaxing and encouraging mood, clean uncluttered composition with calm negative space. No text, no letters, no numbers, no labels, no watermark, no logo.",
+    "caption": "",
+    "alt": ""
+  },
+  {
+    "id": "IMG-018",
+    "file": "images/need-3.webp",
+    "section": "1.1 三大剛需圖示 3",
+    "type": "概念",
+    "ratio": "1:1",
+    "ref": "無",
+    "prompt": "A kind senior mentor in a vest gently handing a glowing golden lantern and a small green sapling to a young entrepreneur, warm light spreading between them, centered square icon-like composition on cream paper. Aspect ratio 1:1. Style: Warm Japanese-style watercolor and gouache storybook illustration, soft early-morning sunlight, palette of sunflower yellow (#FFC23D), tangerine orange (#FF8A3D), fresh leaf green (#2E8B57) and clear sky blue (#3AA9D6) on warm cream paper (#FFF8EC), gentle paper grain, friendly rounded Taiwanese business people in smart-casual clothes, optimistic, relaxing and encouraging mood, clean uncluttered composition with calm negative space. No text, no letters, no numbers, no labels, no watermark, no logo.",
+    "caption": "",
+    "alt": ""
+  },
+  {
+    "id": "IMG-019",
+    "file": "images/ex-1.webp",
+    "section": "4 八大藉口圖 1",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "A business man teeing off on a golf course at 4:30 in the early dawn with the moon still in the sky, a client waiting beyond with a handshake gesture, showing worthwhile effort and paying a price. Aspect ratio 4:3. Style: Warm Japanese-style watercolor and gouache storybook illustration, soft early-morning sunlight, palette of sunflower yellow (#FFC23D), tangerine orange (#FF8A3D), fresh leaf green (#2E8B57) and clear sky blue (#3AA9D6) on warm cream paper (#FFF8EC), gentle paper grain, friendly rounded Taiwanese business people in smart-casual clothes, optimistic, relaxing and encouraging mood, clean uncluttered composition with calm negative space. No text, no letters, no numbers, no labels, no watermark, no logo.",
+    "caption": "",
+    "alt": ""
+  },
+  {
+    "id": "IMG-020",
+    "file": "images/ex-2.webp",
+    "section": "4 八大藉口圖 2",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "A friendly man holding a bunch of colorful club flags in one hand, and a golden bridge in front of him leading toward a lively business marketplace with stalls and shop awnings, turning social ties into business. Aspect ratio 4:3. Style: Warm Japanese-style watercolor and gouache storybook illustration, soft early-morning sunlight, palette of sunflower yellow (#FFC23D), tangerine orange (#FF8A3D), fresh leaf green (#2E8B57) and clear sky blue (#3AA9D6) on warm cream paper (#FFF8EC), gentle paper grain, friendly rounded Taiwanese business people in smart-casual clothes, optimistic, relaxing and encouraging mood, clean uncluttered composition with calm negative space. No text, no letters, no numbers, no labels, no watermark, no logo.",
+    "caption": "",
+    "alt": ""
+  },
+  {
+    "id": "IMG-021",
+    "file": "images/ex-3.webp",
+    "section": "4 八大藉口圖 3",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "A very busy craftsman juggling many small tools and papers with a wall clock behind him, while one large glowing golden invitation envelope descends from above with sparkles, he looks up amazed. Aspect ratio 4:3. Style: Warm Japanese-style watercolor and gouache storybook illustration, soft early-morning sunlight, palette of sunflower yellow (#FFC23D), tangerine orange (#FF8A3D), fresh leaf green (#2E8B57) and clear sky blue (#3AA9D6) on warm cream paper (#FFF8EC), gentle paper grain, friendly rounded Taiwanese business people in smart-casual clothes, optimistic, relaxing and encouraging mood, clean uncluttered composition with calm negative space. No text, no letters, no numbers, no labels, no watermark, no logo.",
+    "caption": "",
+    "alt": ""
+  },
+  {
+    "id": "IMG-022",
+    "file": "images/ex-4.webp",
+    "section": "4 八大藉口圖 4",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "A large magnifying glass checking a pyramid-shaped diagram stamped with a big red cross mark (no text), next to a warm round table where diverse business owners shake hands and sell their own products. Aspect ratio 4:3. Style: Warm Japanese-style watercolor and gouache storybook illustration, soft early-morning sunlight, palette of sunflower yellow (#FFC23D), tangerine orange (#FF8A3D), fresh leaf green (#2E8B57) and clear sky blue (#3AA9D6) on warm cream paper (#FFF8EC), gentle paper grain, friendly rounded Taiwanese business people in smart-casual clothes, optimistic, relaxing and encouraging mood, clean uncluttered composition with calm negative space. No text, no letters, no numbers, no labels, no watermark, no logo.",
+    "caption": "",
+    "alt": ""
+  },
+  {
+    "id": "IMG-023",
+    "file": "images/ex-5.webp",
+    "section": "4 八大藉口圖 5",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Sunrise over a still sleeping city: several business owners sit around a table on a rooftop terrace with steaming coffee cups and notebooks, the fading moon in the sky, focused and productive early morning. Aspect ratio 4:3. Style: Warm Japanese-style watercolor and gouache storybook illustration, soft early-morning sunlight, palette of sunflower yellow (#FFC23D), tangerine orange (#FF8A3D), fresh leaf green (#2E8B57) and clear sky blue (#3AA9D6) on warm cream paper (#FFF8EC), gentle paper grain, friendly rounded Taiwanese business people in smart-casual clothes, optimistic, relaxing and encouraging mood, clean uncluttered composition with calm negative space. No text, no letters, no numbers, no labels, no watermark, no logo.",
+    "caption": "",
+    "alt": ""
+  },
+  {
+    "id": "IMG-024",
+    "file": "images/ex-6.webp",
+    "section": "4 八大藉口圖 6",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "A single gold coin planted in soil growing into a small tree whose branches bear golden coins, a group of business owners happily gathering around it and picking the fruit. Aspect ratio 4:3. Style: Warm Japanese-style watercolor and gouache storybook illustration, soft early-morning sunlight, palette of sunflower yellow (#FFC23D), tangerine orange (#FF8A3D), fresh leaf green (#2E8B57) and clear sky blue (#3AA9D6) on warm cream paper (#FFF8EC), gentle paper grain, friendly rounded Taiwanese business people in smart-casual clothes, optimistic, relaxing and encouraging mood, clean uncluttered composition with calm negative space. No text, no letters, no numbers, no labels, no watermark, no logo.",
+    "caption": "",
+    "alt": ""
+  },
+  {
+    "id": "IMG-025",
+    "file": "images/ex-7.webp",
+    "section": "4 八大藉口圖 7",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "A traveler with a suitcase at an airport window on the left, and far away at a meeting table on the right a colleague stands in for him raising a hand to speak, connected by a gentle dotted line crossing the sky. Aspect ratio 4:3. Style: Warm Japanese-style watercolor and gouache storybook illustration, soft early-morning sunlight, palette of sunflower yellow (#FFC23D), tangerine orange (#FF8A3D), fresh leaf green (#2E8B57) and clear sky blue (#3AA9D6) on warm cream paper (#FFF8EC), gentle paper grain, friendly rounded Taiwanese business people in smart-casual clothes, optimistic, relaxing and encouraging mood, clean uncluttered composition with calm negative space. No text, no letters, no numbers, no labels, no watermark, no logo.",
+    "caption": "",
+    "alt": ""
+  },
+  {
+    "id": "IMG-026",
+    "file": "images/ex-8.webp",
+    "section": "4 八大藉口圖 8",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Two halves: on the left a huge crowd of one hundred tiny gray anonymous figures where one is lost; on the right a small circle of twenty friendly people where one person glows under a warm spotlight and everyone looks at them. Aspect ratio 4:3. Style: Warm Japanese-style watercolor and gouache storybook illustration, soft early-morning sunlight, palette of sunflower yellow (#FFC23D), tangerine orange (#FF8A3D), fresh leaf green (#2E8B57) and clear sky blue (#3AA9D6) on warm cream paper (#FFF8EC), gentle paper grain, friendly rounded Taiwanese business people in smart-casual clothes, optimistic, relaxing and encouraging mood, clean uncluttered composition with calm negative space. No text, no letters, no numbers, no labels, no watermark, no logo.",
+    "caption": "",
+    "alt": ""
   }
 ]
