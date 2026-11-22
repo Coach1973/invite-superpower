@@ -1523,5 +1523,24 @@ $('#lineBtn').href='https://social-plugins.line.me/lineit/share?url='+encodeURIC
 $('#copyBtn').addEventListener('click',function(){ var msg=$('#shareMsg'); copyText($('#shareText').textContent+' '+location.href.split('#')[0],function(){ msg.textContent='已複製，直接貼給朋友'; setTimeout(function(){msg.textContent=''},2500) }); });
 })();
 </script>
+<script>
+/* 停留時間計數：只在畫面看得到時累計秒數；每 15 秒回報一次，離開頁面再補報。不收姓名、不收內容，只送秒數與隨機代號 */
+(function(){
+  try{
+    var vid=localStorage.getItem('pv_vid');
+    if(!vid){vid='v'+Math.random().toString(36).slice(2,12)+Date.now().toString(36);localStorage.setItem('pv_vid',vid);}
+    var sid='s'+Math.random().toString(36).slice(2,12)+Date.now().toString(36);
+    var url='/api/pv/invite-superpower/t',secs=0,last=document.hidden?0:Date.now();
+    function tick(){if(last){var n=Date.now();secs+=(n-last)/1000;last=n;}}
+    function send(){tick();var b=JSON.stringify({sid:sid,vid:vid,s:Math.round(secs)});
+      if(navigator.sendBeacon){navigator.sendBeacon(url,new Blob([b],{type:'text/plain'}));}
+      else{fetch(url,{method:'POST',body:b,keepalive:true,headers:{'Content-Type':'text/plain'}}).catch(function(){});}}
+    document.addEventListener('visibilitychange',function(){if(document.hidden){send();last=0;}else{last=Date.now();}});
+    window.addEventListener('pagehide',send);
+    setInterval(function(){if(!document.hidden)send();},15000);
+    setTimeout(function(){if(!document.hidden)send();},4000);
+  }catch(e){}
+})();
+</script>
 </body>
 </html>
